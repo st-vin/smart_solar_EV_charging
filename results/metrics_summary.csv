@@ -1,0 +1,6 @@
+SEUR,ECSR,GIR,MCS_ksh,CER_tco2_per_month,SCR,E_pv_total_kwh,E_solar_used_kwh,E_curtailed_kwh,E_grid_import_kwh,baseline_grid_kwh,monthly_grid_smart_kwh,annual_savings_ksh,scenario_key,scenario_label
+0.0,0.8,73.4,151297.0,3.718,0.0,0.0,0.0,0.0,37521.0,141267.0,3127.0,1815563.0,A,"Scenario A - Small Day School, Nairobi, No Storage"
+0.0,0.8,72.2,439058.0,10.788,0.0,0.0,0.0,0.0,115781.0,416850.0,9648.0,5268701.0,B,"Scenario B - Medium Boarding, Kisumu, No Storage"
+0.0,0.8,72.2,439067.0,10.788,0.0,0.0,0.0,0.0,115775.0,416850.0,9648.0,5268802.0,C,"Scenario C - Medium Boarding, Nairobi, 20 kWh Storage"
+0.0,1.0,78.1,887483.0,21.807,0.0,0.0,0.0,0.0,171069.0,779629.0,14256.0,10649795.0,D,"Scenario D - Large Boarding, Nakuru, No Storage"
+0.0,1.0,80.0,996696.0,24.49,0.0,0.0,0.0,0.0,171060.0,854509.0,14255.0,11960354.0,E,"Scenario E - Large Boarding, Nakuru, 40 kWh Storage"
